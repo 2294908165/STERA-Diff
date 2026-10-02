@@ -1,0 +1,22 @@
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Datasets and generated artefacts — see data/README.md for how to obtain them
+data/*
+!data/README.md
+save/
+*.pth
+*.pt
+*.npz
+*.h5
+*.pk
+*.log
+.DS_Store

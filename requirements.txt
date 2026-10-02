@@ -1,0 +1,16 @@
+# Matches the environment used for the experiments in the paper
+# (Windows, Python 3.9.25, single NVIDIA GPU with CUDA 12.8).
+python == 3.9.25
+torch == 2.8.0
+numpy == 1.26.4
+pandas == 2.3.3
+scipy == 1.13.1
+scikit-learn == 1.6.1
+pyyaml == 6.0.3
+torchcde == 0.2.5
+
+# Notes
+# - torch must be installed with a CUDA build matching your driver, e.g.
+#     pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+# - torchcde is required by dataset_pems04.py / dataset_pems08.py
+#   (linear_interpolation_coeffs), do not remove it.
