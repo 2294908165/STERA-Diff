@@ -1,1 +1,0 @@
-# STERA-Diff
